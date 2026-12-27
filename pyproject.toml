@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mess-hisab-guard"
+version = "0.1.0"
+description = "Offline audit and month-end settlement for a Bangladesh mess khata: meal rate, fixed-cost split, deposits, feast and duty checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "mess", "meal-rate", "bazaar", "settlement"]
+
+[project.scripts]
+mess-hisab-guard = "mess_hisab_guard.cli:main"
+
+[tool.setuptools]
+packages = ["mess_hisab_guard"]
