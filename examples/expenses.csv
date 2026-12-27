@@ -1,0 +1,9 @@
+date,payer,amount,category,kind,participants,paid_from
+2026-12-02,Rafi,4200,rice and oil,meal,
+2026-12-06,Nayeem,3800,fish and vegetables,meal,
+2026-12-11,Tanvir,3600,meat and spices,meal,
+2026-12-18,Rafi,3400,dal egg potato,meal,
+2026-12-01,Rafi,12000,house rent,fixed,
+2026-12-05,Nayeem,1000,wifi,fixed,
+2026-12-20,Tanvir,2000,electricity,fixed,,own
+2026-12-24,Rafi,2400,biryani feast,feast,Rafi;Nayeem;Tanvir
